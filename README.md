@@ -1,7 +1,11 @@
 # 캡처각 · CaptureGak
 
-**한 번 드래그해 두면, 다음부터는 단축키로 같은 자리를 다시 찍을 수 있습니다.**  
-Windows 10·11 x64용 화면 캡처 도구입니다. 광고와 회원 가입 없이 한국어로 사용할 수 있습니다.
+**초경량, 초간단, 초면에도 쉬운 캡처각.**
+
+<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>를 누르고 원하는 부분을 드래그하면 캡처 끝!  
+문서나 메신저에 바로 붙여넣고, 필요하면 PNG·JPG 파일로도 자동 저장하세요.
+
+Windows 10·11 x64용 한글 화면 캡처 프로그램입니다. 실행 파일은 약 108KB로, 설치나 회원 가입 없이 사용할 수 있습니다. 광고도 없습니다.
 
 **[캡처각 v1.2.4 다운로드 · Windows x64 ZIP](https://github.com/reuno721/CaptureGak/releases/download/v1.2.4/CaptureGak-v1.2.4-win-x64.zip)**　·　[모든 버전](https://github.com/reuno721/CaptureGak/releases)
 
