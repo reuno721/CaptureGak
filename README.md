@@ -5,7 +5,7 @@
 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>를 누르고 원하는 부분을 드래그하면 캡처 끝!  
 같은 크기로 여러 장이 필요하다면 박스는 그대로 두고 사진만 넘겨 가며 찍으세요.
 
-**[캡처각 v1.4.0 다운로드 · Windows x64 ZIP](https://github.com/reuno721/CaptureGak/releases/download/v1.4.0/CaptureGak-v1.4.0-win-x64.zip)**　·　[업데이트 내역](https://github.com/reuno721/CaptureGak/releases/tag/v1.4.0)　·　[모든 버전](https://github.com/reuno721/CaptureGak/releases)
+**[캡처각 v1.4.1 다운로드 · Windows x64 ZIP](https://github.com/reuno721/CaptureGak/releases/download/v1.4.1/CaptureGak-v1.4.1-win-x64.zip)**　·　[업데이트 내역](https://github.com/reuno721/CaptureGak/releases/tag/v1.4.1)　·　[모든 버전](https://github.com/reuno721/CaptureGak/releases)
 
 Windows 10·11 x64용 한글 화면 캡처 프로그램입니다. 설치, 회원 가입, 광고 없이 사용할 수 있습니다. ZIP은 약 84KB, 실행 파일은 약 142KB입니다.
 
@@ -70,7 +70,9 @@ Windows 10·11 x64용 한글 화면 캡처 프로그램입니다. 설치, 회원
 | 고정 박스 | Enter 또는 박스 안 클릭 | 캡처 |
 | 영역 선택 중 | Esc 또는 우클릭 | 취소 |
 
-시계 옆 **캡처각 아이콘을 우클릭**하면 저장 방식, 고정 캡처, 단축키, 효과음과 로그인 시 실행 여부를 바꿀 수 있습니다. **저장 설정 → 사용법 보기**에서 안내를 다시 확인하세요.
+시계 옆 **캡처각 아이콘을 우클릭**하면 저장 방식, 고정 캡처, 단축키와 효과음을 바꿀 수 있습니다. **저장 설정 → 사용법 보기**에서 안내를 다시 확인하세요.
+
+Windows에 로그인할 때마다 캡처각을 자동으로 실행하려면 시계 옆 캡처각 아이콘을 우클릭하고 **윈도우 시작 시 자동 실행**을 켜세요.
 
 ## 업데이트와 사용 환경
 
