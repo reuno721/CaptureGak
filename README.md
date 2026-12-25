@@ -1,13 +1,18 @@
 # 캡처각 · CaptureGak
 
+한국어 · [English quick start](#english)
+
 **초경량, 초간단, 초면에도 쉬운 캡처각.**
 
 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd>를 누르고 원하는 부분을 드래그하면 캡처 끝!  
 같은 크기로 여러 장이 필요하다면 박스는 그대로 두고 사진만 넘겨 가며 찍으세요.
 
-**[캡처각 v1.4.1 다운로드 · Windows x64 ZIP](https://github.com/reuno721/CaptureGak/releases/download/v1.4.1/CaptureGak-v1.4.1-win-x64.zip)**　·　[업데이트 내역](https://github.com/reuno721/CaptureGak/releases/tag/v1.4.1)　·　[모든 버전](https://github.com/reuno721/CaptureGak/releases)
+**[캡처각 v1.5.0 다운로드 · Windows x64 ZIP](https://github.com/reuno721/CaptureGak/releases/download/v1.5.0/CaptureGak-v1.5.0-win-x64.zip)**　·　[업데이트 내역](https://github.com/reuno721/CaptureGak/releases/tag/v1.5.0)　·　[모든 버전](https://github.com/reuno721/CaptureGak/releases)
 
-Windows 10·11 x64용 한글 화면 캡처 프로그램입니다. 설치, 회원 가입, 광고 없이 사용할 수 있습니다. ZIP은 약 84KB, 실행 파일은 약 142KB입니다.
+Windows 10·11 x64용 한국어·영어 화면 캡처 프로그램입니다. 설치, 회원 가입, 광고 없이 사용할 수 있습니다. ZIP은 약 90KB, 실행 파일은 약 160KB입니다.
+
+**표시 언어**  
+Windows 표시 언어가 한국어이면 한국어로, 그 외에는 영어로 실행됩니다. 시계 옆 캡처각 아이콘을 우클릭하고 **언어 / Language**에서 Windows 표시 언어, 한국어, English 중 하나를 고르세요. 확인하면 캡처각이 다시 시작됩니다.
 
 ## 처음 한 장 찍기
 
@@ -39,8 +44,8 @@ Windows 10·11 x64용 한글 화면 캡처 프로그램입니다. 설치, 회원
 
 | 저장 방식 | 캡처한 뒤 |
 | --- | --- |
-| 클립보드 임시 저장 | 파일을 만들지 않습니다. 다음 사진을 찍기 전에 **Ctrl + V**로 붙여넣으세요. |
-| 파일로 자동 저장 | 클립보드에 복사하고 지정한 폴더에도 저장합니다. PNG는 원본 화질을 유지하고 JPG는 품질을 1~100으로 조절할 수 있습니다. |
+| 클립보드에만 복사 | 파일을 만들지 않습니다. 다음 사진을 찍기 전에 **Ctrl + V**로 붙여넣으세요. |
+| 이미지 파일도 저장 | 클립보드에 복사하고 지정한 폴더에도 저장합니다. PNG는 원본 화질을 유지하고 JPG는 품질을 1~100으로 조절할 수 있습니다. |
 
 파일 자동 저장을 쓸 때 고정 박스의 **이름 묻기**를 켜면 사진을 확인하면서 이름을 정할 수 있습니다.
 
@@ -82,3 +87,20 @@ Windows에 로그인할 때마다 캡처각을 자동으로 실행하려면 시�
 - 배포 파일은 디지털 서명이 없는 실행 파일입니다. 업무용 PC에서는 소속 기관의 프로그램 사용 및 화면 캡처 규정을 확인하세요.
 
 이 저장소에는 한글 사용 안내와 [배포 파일](https://github.com/reuno721/CaptureGak/releases)을 제공합니다. [오류 제보 및 기능 제안](https://github.com/reuno721/CaptureGak/issues)에는 Windows 버전과 재현 순서를 적어 주세요. 개인정보나 업무 자료는 가려 주세요.
+
+## English
+
+**[Download CaptureGak 1.5.0 for Windows 10/11 x64](https://github.com/reuno721/CaptureGak/releases/download/v1.5.0/CaptureGak-v1.5.0-win-x64.zip)**
+
+A lightweight, ad-free screenshot tool. No installation or account is required.
+
+1. Extract the ZIP and run **캡처각.exe**. The same executable supports both languages.
+2. Follow the four setup screens, select **Clipboard only** or **Save image files**, then click **Start**. Both options copy the screenshot. The second also saves a PNG or JPG.
+3. Press **Ctrl + Shift + C**, drag to select an area, then paste with **Ctrl + V**. Right-click or press **Esc** to cancel.
+4. For repeat captures, press **C** once more before dragging. Press **F2** to edit the size. Turn on **Repeat**, press **Enter**, then switch images and click **Capture**.
+
+**Language** — CaptureGak follows the Windows display language by default. Korean Windows uses Korean. Other languages use English. Right-click the tray icon, open **언어 / Language**, select **English**, **한국어** or **Windows language**, then confirm the restart.
+
+**Updates** — Exit from the tray menu, then replace the existing executable in the same folder. Your settings are retained. This portable build is unsigned. Screenshots stay on your device unless you share them or enable syncing in Windows or another service.
+
+See **Quick Start.txt** in the ZIP for more shortcuts and troubleshooting. [Report an issue](https://github.com/reuno721/CaptureGak/issues) without posting private screenshots.
